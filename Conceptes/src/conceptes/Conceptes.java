@@ -86,20 +86,6 @@ public class Conceptes {
          //for(int i = n; i <= n + 5; i++){
             //System.out.println(i);
          //}
-                
-        
-        
-        char pie = 'z';
-        double golesGeneral = 5;
-        double partidosJugados = 3;
-        double promedioGolPartido;
-
-                
-        promedioGolPartido = golesGeneral / partidosJugados;
-        
-        System.out.println("Pie del jugador: " + pie);
-        System.out.println("Goles en general: " + golesGeneral);
-        System.out.println("Promedio goles: " + promedioGolPartido);
     }
     
 }

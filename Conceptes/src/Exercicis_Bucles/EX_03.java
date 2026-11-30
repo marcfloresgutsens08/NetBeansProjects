@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
-package iteracions;
+package Exercicis_Bucles;
 
 import java.util.Scanner;
 
@@ -10,7 +10,7 @@ import java.util.Scanner;
  *
  * @author mfl2786
  */
-public class EX_06 {
+public class EX_03 {
 
     /**
      * @param args the command line arguments
@@ -25,12 +25,18 @@ public class EX_06 {
         
         System.out.println("Contant...");
         
-        for(contador = 0; contador <= numeroFinal; contador ++){
+        while(contador <= numeroFinal){
             if(contador % 2 == 0){
                 System.out.println(contador);
             }
-            
+            contador++;
         }
+        
+
+
+
+
+
     }
     
 }
