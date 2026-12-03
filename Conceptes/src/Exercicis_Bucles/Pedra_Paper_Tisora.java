@@ -22,6 +22,8 @@ public class Pedra_Paper_Tisora {
         Scanner Lector = new Scanner(System.in);
         
         int seleccionatPropi;
+        int winsPropies = 0;
+        int winsMaquina = 0;
         boolean exit = false;
         String nom = "";
         
@@ -57,26 +59,36 @@ public class Pedra_Paper_Tisora {
             
             }else if(seleccionatPropi == PEDRA && seleccionatMaquina == PAPER){
                 
-                System.out.println("La maquina ha escollit " + nom + ". Guanya la Maquina!");
-                exit = true;
+                System.out.println("La maquina ha escollit " + nom + ". Punt de la Maquina!");
+                winsMaquina ++ ;
                 
             }else if(seleccionatPropi == PAPER && seleccionatMaquina == TISORES){
                 
-                System.out.println("La maquina ha escollit " + nom + ". Guanya la Maquina!");
-                exit = true;
+                System.out.println("La maquina ha escollit " + nom + ". Punt de la Maquina!");
+                winsMaquina ++ ;
                 
             }else if(seleccionatPropi == TISORES && seleccionatMaquina == PEDRA){
             
-                System.out.println("La maquina ha escollit " + nom + ". Guanya la Maquina!");
-                exit = true;
+                System.out.println("La maquina ha escollit " + nom + ". Punt de la Maquina!");
+                winsMaquina ++ ;
                 
             }else{
             
-                System.out.println("La maquina ha escollit " + nom + ". Has guanyat!");
-                exit = true;
+                System.out.println("La maquina ha escollit " + nom + ". Punt teu!");
+                winsPropies ++ ;
                 
             }
             
+            if(winsMaquina == 3){
+            
+                exit = true;
+                System.out.println("Fi de la partida, has perdut.");
+            }else if(winsPropies == 3){
+            
+                exit = true;
+                System.out.println("Fi de la partida, has guanyat!!!");
+                
+            }
         
         }while (exit == false);
     }
