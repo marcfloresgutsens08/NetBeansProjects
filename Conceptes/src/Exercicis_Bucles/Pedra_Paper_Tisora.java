@@ -22,8 +22,6 @@ public class Pedra_Paper_Tisora {
         Scanner Lector = new Scanner(System.in);
         
         int seleccionatPropi;
-        int winsMaquina;
-        int winsPropies;
         boolean exit = false;
         String nom = "";
         
@@ -44,12 +42,13 @@ public class Pedra_Paper_Tisora {
             
                 case 1 :
                     nom = "Pedra";
-                
+                    break;
                 case 2 :
                     nom = "Paper";
-                
+                    break;
                 case 3 :
                     nom = "Tisores";
+                    break;
             }
             
             if(seleccionatPropi == seleccionatMaquina){
